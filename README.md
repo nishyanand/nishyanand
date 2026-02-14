@@ -1,6 +1,6 @@
 <!-- ================== HEADER ================== -->
 
-<h1 align="center">Hey 👋, I'm Nishan</h1>
+<h1 align="center">Hey 👋, I'm Nisha Anand</h1>
 <h3 align="center">🚀 AI & Full-Stack Developer</h3>
 
 <p align="center">
